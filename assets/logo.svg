@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#17202b"/>
+  <circle cx="52" cy="40" r="2.4" fill="#dfe9ef"/>
+  <circle cx="120" cy="28" r="1.8" fill="#dfe9ef"/>
+  <circle cx="86" cy="74" r="1.6" fill="#dfe9ef"/>
+  <circle cx="188" cy="58" r="30" fill="#c1442e"/>
+  <circle cx="176" cy="48" r="6" fill="#a33327"/>
+  <circle cx="198" cy="70" r="4.5" fill="#8f2b20"/>
+  <path d="M96 118 Q 150 74 162 66" fill="none" stroke="#57d9c5" stroke-width="3" stroke-dasharray="6 7"/>
+  <path d="M96 118 Q 156 92 166 84" fill="none" stroke="#57d9c5" stroke-width="2.4" stroke-dasharray="6 7" opacity=".55"/>
+  <path d="M30 84 Q 66 168 138 146 Q 82 108 30 84 Z" fill="#dfe6ea"/>
+  <path d="M30 84 Q 82 108 138 146" fill="none" stroke="#8fa3b3" stroke-width="3"/>
+  <line x1="84" y1="116" x2="96" y2="118" stroke="#46586a" stroke-width="4"/>
+  <circle cx="96" cy="118" r="5.5" fill="#e8b34b" stroke="#7a5a17" stroke-width="1.6"/>
+  <path d="M66 196 L84 140 L102 196 Z" fill="#8fa3b3"/>
+  <rect x="48" y="194" width="72" height="8" fill="#46586a"/>
+  <path d="M0 240 L0 208 L240 208 L240 240 Z" fill="#5d4030"/>
+  <text x="120" y="230" text-anchor="middle" font-family="monospace" font-size="15" letter-spacing="3" fill="#e8d5b5">ARA 998</text>
+</svg>
